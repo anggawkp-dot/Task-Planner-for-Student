@@ -1,0 +1,38 @@
+[
+    {
+        "title": "Mempelajari materi Cisco Packet Tracer",
+        "subject": "Informatika",
+        "deadline": "2026-12-19",
+        "priority": "Sedang",
+        "status": "Selesai",
+        "description": "Tidak ada sejauh ini.",
+        "id": "503312ee-ad12-4cd0-ae7b-cb6674cd10dc"
+    },
+    {
+        "title": "Makalah Eco-Youth",
+        "subject": "BIologi",
+        "deadline": "2026-12-30",
+        "priority": "Tinggi",
+        "status": "Sedang dikerjakan",
+        "description": "Masih perlu observasi lebih lanjut.",
+        "id": "8a411dba-3825-4e19-aadf-ff3d66bf6bb7"
+    },
+    {
+        "title": "Mengerjakan Google Form",
+        "subject": "Kimia",
+        "deadline": "2026-12-07",
+        "priority": "Rendah",
+        "status": "Selesai",
+        "description": "Menunggu link dari guru.",
+        "id": "41265363-da96-4b4b-8a94-354477033b6a"
+    },
+    {
+        "title": "Video Pencak Silat",
+        "subject": "PJOK",
+        "deadline": "2026-12-11",
+        "priority": "Sedang",
+        "status": "Sedang dikerjakan",
+        "description": "Gerakan kombinasinya susah, jadi masih perlu waktu dalam pengerjaan",
+        "id": "12ed9703-37d6-4756-a9b6-b4d2b4102e18"
+    }
+]
